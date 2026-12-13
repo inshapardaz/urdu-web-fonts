@@ -4,6 +4,7 @@
   "description": "Urdu Web Fonts",
   "main": "index.js",
   "scripts": {
+    "start": "node scripts/start.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -15,5 +16,8 @@
   "bugs": {
     "url": "https://github.com/umerfaruk/urdu-web-fonts/issues"
   },
-  "homepage": "https://github.com/umerfaruk/urdu-web-fonts#readme"
+  "homepage": "https://github.com/umerfaruk/urdu-web-fonts#readme",
+  "devDependencies": {
+    "serve": "^14.2.8"
+  }
 }
